@@ -21,3 +21,7 @@ Cobrança facilitada das contribuições mensais.
 * Disponibilidade de várias formas para pagamento, à escolha do associado.
 * Possibilidade de realização de campanhas para negociação de valores devidos (descontos, parcelamentos, etc).
 * Integração com módulo _**Financeiro**_.
+
+## Operacional
+* Descentralização de todas as operações possíveis, tal como pessoas realizarem seus próprios cadastros pessoais (contas), etc.
+* Automação total de operações que não exijam realmente a interação humana para ocorrer, tal como o lançamento contábil à partir de movimentação financeira.
